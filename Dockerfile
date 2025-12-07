@@ -1,4 +1,4 @@
-from python:3.9
+from python:3.14.1
 RUN set -ex;\
     apt-get update;\
     apt-mark hold keyboard-configuration;\
